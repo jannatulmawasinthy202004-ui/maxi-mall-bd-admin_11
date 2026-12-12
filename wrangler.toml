@@ -1,0 +1,12 @@
+name = "maxi-mall-bd-admin"
+main = "worker.js"
+compatibility_date = "2026-12-13"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "Maxi_mall_bd"
+database_id = "b93f92c1-d693-4193-8e05-dd6bfea18cc3"
